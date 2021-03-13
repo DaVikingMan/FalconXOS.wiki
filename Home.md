@@ -1,3 +1,3 @@
-                                                          **Welcome to the TerminalXOS wiki!**
+                                                           **Welcome to the TerminalXOS wiki!**                                                                 
 
-                                                                  Wiki coming soon!
+                                                                    _Wiki coming soon!_
